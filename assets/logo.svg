@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">LatticeKit icon</title>
+  <desc id="desc">A pastel node-and-connection lattice symbol for LatticeKit.</desc>
+
+  <defs>
+    <linearGradient id="lk-stroke-main" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9B7BFF"/>
+      <stop offset="0.45" stop-color="#67B7FF"/>
+      <stop offset="1" stop-color="#59E4CF"/>
+    </linearGradient>
+    <linearGradient id="lk-stroke-soft" x1="10" y1="95" x2="110" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78A9FF" stop-opacity="0.78"/>
+      <stop offset="0.5" stop-color="#A98CFF" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#64E6D1" stop-opacity="0.78"/>
+    </linearGradient>
+    <radialGradient id="lk-node-purple" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#DCCFFF"/>
+      <stop offset="0.55" stop-color="#A889FF"/>
+      <stop offset="1" stop-color="#7D6BFF"/>
+    </radialGradient>
+    <radialGradient id="lk-node-blue" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#D9F0FF"/>
+      <stop offset="0.55" stop-color="#77BDFF"/>
+      <stop offset="1" stop-color="#4D86F7"/>
+    </radialGradient>
+    <radialGradient id="lk-node-cyan" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#D9FFFB"/>
+      <stop offset="0.55" stop-color="#6FEADF"/>
+      <stop offset="1" stop-color="#39C8C3"/>
+    </radialGradient>
+    <linearGradient id="lk-word-kit" x1="0" y1="0" x2="230" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#62B7FF"/>
+      <stop offset="0.48" stop-color="#64E5D3"/>
+      <stop offset="1" stop-color="#A586FF"/>
+    </linearGradient>
+  </defs>
+
+
+  <g id="latticekit-mark">
+    <!-- lattice links -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
+      <path d="M34 24 L84 24 L97 59 L84 94 L34 94 L21 59 Z" stroke="url(#lk-stroke-main)" stroke-width="8"/>
+      <path d="M34 24 L60 59 L84 24" stroke="url(#lk-stroke-soft)" stroke-width="8" opacity="0.70"/>
+      <path d="M21 59 L60 59 L97 59" stroke="url(#lk-stroke-soft)" stroke-width="8" opacity="0.74"/>
+      <path d="M34 94 L60 59 L84 94" stroke="url(#lk-stroke-soft)" stroke-width="8" opacity="0.70"/>
+    </g>
+    <!-- glow dots under nodes -->
+    <g opacity="0.28">
+      <circle cx="34" cy="24" r="14" fill="#9B7BFF"/>
+      <circle cx="84" cy="24" r="14" fill="#66DFF0"/>
+      <circle cx="21" cy="59" r="14" fill="#B19DFF"/>
+      <circle cx="60" cy="59" r="15" fill="#67B7FF"/>
+      <circle cx="97" cy="59" r="14" fill="#65E1D1"/>
+      <circle cx="34" cy="94" r="14" fill="#6BA6FF"/>
+      <circle cx="84" cy="94" r="14" fill="#59E4CF"/>
+    </g>
+    <!-- primary nodes -->
+    <circle cx="34" cy="24" r="11" fill="url(#lk-node-purple)"/>
+    <circle cx="84" cy="24" r="11" fill="url(#lk-node-cyan)"/>
+    <circle cx="21" cy="59" r="11" fill="url(#lk-node-purple)" opacity="0.82"/>
+    <circle cx="60" cy="59" r="12" fill="url(#lk-node-blue)"/>
+    <circle cx="97" cy="59" r="11" fill="url(#lk-node-cyan)"/>
+    <circle cx="34" cy="94" r="11" fill="url(#lk-node-blue)"/>
+    <circle cx="84" cy="94" r="11" fill="url(#lk-node-cyan)"/>
+  </g>
+
+</svg>

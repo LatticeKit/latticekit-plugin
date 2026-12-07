@@ -1,0 +1,12 @@
+{
+  "name": "latticekit",
+  "description": "Ask about the business you run on LatticeKit: today's bookings, open times, customers, offers, products and resources. Booking changes go to a person at the business, who approves them in LatticeKit before anything changes.",
+  "version": "0.1.0",
+  "author": { "name": "LatticeKit LLC", "email": "hello@latticekit.app" },
+  "homepage": "https://latticekit.tech",
+  "repository": "https://github.com/LatticeKit/latticekit-plugin",
+  "license": "MIT",
+  "keywords": ["booking", "scheduling", "appointments", "customers", "small business", "operations"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}

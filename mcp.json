@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "latticekit": {
+      "url": "https://api.latticekit.app/agent/v1/mcp"
+    }
+  }
+}
